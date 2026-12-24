@@ -18,7 +18,7 @@ If you maintain open source that developers rely on, we want to help:
 
 # Sponsored Projects
 
-<a href="https://github.com/ixartz/Next-js-Boilerplate" target="_blank"><img src="https://github.com/ixartz.png?size=100" alt="Next.js Boilerplate" height="50" /></a> <a href="https://github.com/rclone/rclone" target="_blank"><img src="https://github.com/rclone.png?size=100" alt="rclone" height="50" /></a> <a href="https://github.com/evensurface/upload-sdk" target="_blank"><img src="https://github.com/evensurface.png?size=100" alt="Upload SDK" height="50" /></a>
+<a href="https://github.com/ixartz/Next-js-Boilerplate" target="_blank"><img src="https://github.com/ixartz.png?size=100" alt="Next.js Boilerplate" height="50" /></a> <a href="https://github.com/rclone/rclone" target="_blank"><img src="https://github.com/rclone.png?size=100" alt="rclone" height="50" /></a> <a href="https://github.com/evensurface/upload-sdk" target="_blank"><img src="https://github.com/evensurface.png?size=100" alt="Upload SDK" height="50" /></a><a href="https://github.com/pontusab/hyper" target="_blank"><img src="https://hyperjs.ai/icon.svg" alt="Hyper" height="50" /></a>
 
 **Apply to the program**
 
